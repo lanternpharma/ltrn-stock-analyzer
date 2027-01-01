@@ -1,11 +1,11 @@
 {
   "ticker": "LTRN",
-  "fetched_at": "2026-12-31T22:01:03Z",
+  "fetched_at": "2027-01-01T22:01:04Z",
   "price": 0.167,
   "previous_close": 0.16500000655651093,
   "change": 0.002,
   "change_pct": 1.2121,
-  "volume": 694963,
+  "volume": 695000,
   "market_cap": 2653058,
   "fifty_two_week_high": 4.34,
   "fifty_two_week_low": 0.141,
